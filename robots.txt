@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shubhavela.investyum.com/sitemap.xml
